@@ -295,9 +295,9 @@ GET     /api/payments/my
 
 # 🌐 Deployment
 
-Frontend : Vercel (Coming Soon)
+Frontend : Vercel 
 
-Backend : Render (Coming Soon)
+Backend : Render 
 
 Database : MongoDB Atlas
 
