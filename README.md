@@ -21,9 +21,9 @@ This project provides a complete online shopping experience with user authentica
 | Wishlist | ✅ |
 | Checkout | ✅ |
 | Cash on Delivery | ✅ |
-| Demo Card Payment | ✅ |
-| Demo UPI Payment | ✅ |
-| OTP Verification (Demo) | ✅ |
+|  Card Payment | ✅ |
+|  UPI Payment | ✅ |
+| OTP Verification  | ✅ |
 | Payment Success / Failed | ✅ |
 | Payment History | ✅ |
 | My Orders | ✅ |
